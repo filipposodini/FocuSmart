@@ -1,0 +1,14 @@
+{
+  "name": "Salus — Profilo sanitario",
+  "short_name": "Salus",
+  "description": "Gestisci visite, medici, armadietto medicinali, scadenze e acquisto online dei farmaci.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0f766e",
+  "lang": "it",
+  "icons": [
+    { "src": "./assets/icons/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
